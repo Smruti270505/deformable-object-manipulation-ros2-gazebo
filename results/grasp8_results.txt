@@ -1,0 +1,61 @@
+== controllers
+[92mjoint_state_broadcaster[0m joint_state_broadcaster/JointStateBroadcaster          [92mactive[0m
+[92marm_controller         [0m joint_trajectory_controller/JointTrajectoryController  [92mactive[0m
+[92mgripper_controller     [0m joint_trajectory_controller/JointTrajectoryController  [92mactive[0m
+== before
+
+Requesting state for world [deformable_world]...
+
+Model: [12]
+  - Name: deformable_object
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.540700 0.000000 0.844999]
+    [0.000000 -0.000000 0.000000]
+== at grasp (before pinch)
+
+Requesting state for world [deformable_world]...
+
+Model: [12]
+  - Name: deformable_object
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.540700 0.000000 0.844999]
+    [0.000000 -0.000000 0.000000]
+  name: "link2"
+    z: 0.84137562514094788
+  name: "finger_left"
+    z: 0.10233794493929704
+  name: "finger_right"
+    z: 0.10013175837414301
+== after pinch
+
+Requesting state for world [deformable_world]...
+
+Model: [12]
+  - Name: deformable_object
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.540700 0.000000 0.844999]
+    [0.000000 -0.000000 0.000000]
+  name: "link2"
+    z: 0.84046305895899365
+  name: "finger_left"
+    z: 0.10134615952942394
+  name: "finger_right"
+    z: 0.10011823213134652
+== lifted (success if z > 0.90)
+
+Requesting state for world [deformable_world]...
+
+Model: [12]
+  - Name: deformable_object
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.514103 -0.000225 1.022350]
+    [0.036736 -0.365940 -0.000000]
+== final
+
+Requesting state for world [deformable_world]...
+
+Model: [12]
+  - Name: deformable_object
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.514003 0.000000 1.033750]
+    [0.000166 -0.297499 0.000015]

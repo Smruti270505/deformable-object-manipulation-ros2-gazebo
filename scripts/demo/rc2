@@ -1,0 +1,10 @@
+source ~/.bashrc
+source ~/deformable_robot_ws/install/setup.bash 2>/dev/null
+alias startsim='~/demo/1_start_sim.sh'
+alias check='~/demo/2_check.sh'
+alias grasp='~/demo/3_run_grasp.sh'
+alias results='~/demo/4_results.sh'
+alias video='~/demo/5_video.sh'
+alias code='~/demo/6_show_code.sh'
+clear
+echo "TAB 2 - DEMO (on your turn):   check    then    grasp"

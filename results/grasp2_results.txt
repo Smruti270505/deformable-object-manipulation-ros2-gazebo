@@ -1,0 +1,22 @@
+=== Grasp2 Sunday 11 October 2026 05:13:16 PM IST
+1 open + pre
+2 descend
+BEFORE close strip:
+    [-0.540700 -0.000000 0.854999]
+3 close slowly
+AFTER close fingers:
+  name: "finger_left"     x: 0.3702928454284391   name: "finger_right"     x: 0.50023290198002623 
+AFTER close strip:
+    [-0.547591 0.000000 0.855000]
+4 lift
+AFTER lift strip (success if z about 1.0 world, i.e. > 0.95):
+    [-0.547591 0.000000 0.855000]
+hinges:
+name: "deformable_object"   position {   name: "hinge1"     position {     position: -4.8994949764744573e-08   name: "hinge2"     position {     position: -5.0510222370924755e-10   name: "hinge3"     position {     position: -5.0510219452132847e-10   name: "hinge4"     position {     position: -4.8994949765383368e-08 
+5 hold 4 s
+AFTER hold strip:
+    [-0.547591 0.000000 0.855000]
+6 lower + release
+7 retreat
+FINAL strip:
+    [-0.547591 0.000000 0.855000]

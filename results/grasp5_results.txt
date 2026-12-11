@@ -1,0 +1,26 @@
+=== Grasp5 (physical pinch of elastic rope) Tuesday 13 October 2026 11:15:43 AM IST
+1 open + pre
+2 descend
+BEFORE pinch rope center:
+    [-0.540700 0.000000 0.844999]
+BEFORE hinges (rad):
+0.00 0.00 0.00 0.00 -0.00 -0.00 0.00 0.00 -0.00 -0.00 -0.00 -0.00 
+3 pinch (right finger presses rope into fixed jaw)
+AFTER pinch rope center:
+    [-0.540700 0.000000 0.844999]
+4 lift
+AFTER lift rope center (success if z > 0.90):
+    [-0.633506 -0.000000 0.876667]
+AFTER lift hinges (rad, bigger = more bent):
+0.00 -0.11 -0.11 -0.07 -0.01 0.29 -0.29 0.01 0.07 0.11 0.11 -0.00 
+5 hold 4 s
+AFTER hold rope center:
+    [-0.708039 -0.000000 0.912894]
+AFTER hold hinges (rad):
+-0.15 -0.14 -0.12 -0.04 0.05 0.41 -0.41 -0.05 0.04 0.12 0.14 0.15 
+6 lower + release
+7 retreat
+FINAL rope center:
+    [-0.708485 0.000002 0.844999]
+FINAL hinges (rad):
+0.00 0.00 0.00 0.00 -0.00 -0.00 0.00 0.00 -0.00 -0.00 -0.00 -0.00 

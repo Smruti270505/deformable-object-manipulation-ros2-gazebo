@@ -1,0 +1,16 @@
+=== Grasp4 (simplified carried grasp) Monday 12 October 2026 08:20:28 PM IST
+1 open + pre
+2 descend
+BEFORE lift strip:
+    [-0.540700 0.000000 0.857000]
+3 close fingers
+4 lift (carry)
+AFTER lift strip (success if z > 0.95):
+    [-0.545924 0.000000 1.016170]
+5 hold 4 s
+AFTER hold strip:
+    [-0.545924 0.000000 1.016170]
+6 lower + release
+7 retreat
+FINAL strip:
+    [-0.540700 0.000000 0.857000]

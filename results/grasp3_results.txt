@@ -1,0 +1,18 @@
+=== Grasp3 (simplified attach grasp) Sunday 11 October 2026 05:25:23 PM IST
+1 open + pre
+2 descend
+BEFORE grasp strip:
+    [-0.540700 -0.000000 0.854999]
+3 close fingers + attach
+4 lift
+AFTER lift strip (success if z > 0.95):
+    [-0.540700 -0.000000 0.854999]
+hinges:
+name: "deformable_object"   position {   name: "hinge1"     position {     position: -2.0147715513255228e-05   name: "hinge2"     position {     position: 2.0048945276046394e-05   name: "hinge3"     position {     position: 2.004894528196106e-05   name: "hinge4"     position {     position: -2.01477155059753e-05 
+5 hold 4 s
+AFTER hold strip:
+    [-0.540700 -0.000000 0.854999]
+6 lower + detach
+7 retreat
+FINAL strip:
+    [-0.680663 -0.000003 0.855000]

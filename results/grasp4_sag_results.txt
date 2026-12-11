@@ -1,0 +1,90 @@
+=== Grasp4 (simplified carried grasp) Sunday 11 October 2026 07:48:35 PM IST
+1 open + pre
+2 descend
+BEFORE lift strip:
+    [-0.540700 -0.000000 0.855000]
+3 close fingers
+4 lift (carry)
+AFTER lift strip (success if z > 0.95):
+    [-0.497403 0.023080 0.854999]
+hinges (rad):
+
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.782398058380484e-05   
+  name: "hinge2"     position: -7.124971908619783e-06   
+  name: "hinge3"     position: -9.7862179822174569e-06   
+  name: "hinge4"     position: 3.2779378827310767e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.7548279790483568e-05   
+  name: "hinge2"     position: -7.0529869318509532e-06   
+  name: "hinge3"     position: -9.6894350009326814e-06   
+  name: "hinge4"     position: 3.2609311308766233e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.7275335948297717e-05   
+  name: "hinge2"     position: -6.9817218585498818e-06   
+  name: "hinge3"     position: -9.5936198188512423e-06   
+  name: "hinge4"     position: 3.2440931653334179e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.7005121488564708e-05   
+  name: "hinge2"     position: -6.9111694887314471e-06   
+  name: "hinge3"     position: -9.4987627585377442e-06   
+  name: "hinge4"     position: 3.2274222980365051e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.6737609118315972e-05   
+  name: "hinge2"     position: -6.8413226943489932e-06   
+  name: "hinge3"     position: -9.40485423935042e-06   
+  name: "hinge4"     position: 3.2109168578041379e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: -2.647277181746923e-05   
+  name: "hinge2"     position: -6.7721744187005567e-06   
+  name: "hinge3"     position: -9.3118847764236516e-06   
+  name: "hinge4"     position: 3.1945751901706174e-05 
+5 hold 4 s
+AFTER hold strip:
+    [-0.532749 -0.000023 0.854841]
+AFTER hold hinges:
+
+  name: "deformable_object"   
+  name: "hinge1"     position: 2.1001476646483479e-06   
+  name: "hinge2"     position: 0.00011918377510372117   
+  name: "hinge3"     position: 0.00015477311189753437   
+  name: "hinge4"     position: -5.9540598901562616e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 2.07793838846765e-06   
+  name: "hinge2"     position: 0.00011799217684120314   
+  name: "hinge3"     position: 0.00015322559036478586   
+  name: "hinge4"     position: -5.8946414086572033e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 2.0559516010386865e-06   
+  name: "hinge2"     position: 0.00011681249389177986   
+  name: "hinge3"     position: 0.00015169354397923465   
+  name: "hinge4"     position: -5.8358170474980574e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 2.0341850700620771e-06   
+  name: "hinge2"     position: 0.00011564460711494132   
+  name: "hinge3"     position: 0.00015017681799002236   
+  name: "hinge4"     position: -5.7775808666930078e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 2.012636585726324e-06   
+  name: "hinge2"     position: 0.00011448839856135148   
+  name: "hinge3"     position: 0.00014867525919377606   
+  name: "hinge4"     position: -5.7199269856347912e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 1.9913039604442669e-06   
+  name: "hinge2"     position: 0.00011334375146092365   
+  name: "hinge3"     position: 0.00014718871591915924   
+  name: "hinge4"     position: -5.6628495824957813e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 1.9701850286372772e-06   
+  name: "hinge2"     position: 0.00011221055021103717   
+  name: "hinge3"     position: 0.00014571703801155784   
+  name: "hinge4"     position: -5.6063428936474435e-05 
+  name: "deformable_object"   
+  name: "hinge1"     position: 1.9492776465334933e-06   
+  name: "hinge2"     position: 0.00011108868036486375   
+  name: "hinge3"     position: 0.00014426007681785211   
+  name: "hinge4"     position: -5.5504012130716485e-05 
+6 lower + release
+7 retreat
+FINAL strip:
+    [-0.540700 0.000006 0.855007]
